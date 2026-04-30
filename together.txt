@@ -1,0 +1,3 @@
+This will be a collaboration.
+
+I will predict taxi booking cancellations using machine learning. (Victor)
